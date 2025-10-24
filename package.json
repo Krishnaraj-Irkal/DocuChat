@@ -1,0 +1,34 @@
+{
+  "name": "docuchat",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install --prefix frontend && npm install --prefix backend",
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"npm run dev --prefix backend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "start": "npm run start --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Krishnaraj-Irkal/DocuChat.git"
+  },
+  "keywords": [
+    "pdf",
+    "chat",
+    "ai",
+    "document",
+    "gemini"
+  ],
+  "author": "Krishnaraj Irkal",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Krishnaraj-Irkal/DocuChat/issues"
+  },
+  "homepage": "https://github.com/Krishnaraj-Irkal/DocuChat#readme",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
